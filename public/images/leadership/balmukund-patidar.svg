@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="440" viewBox="0 0 400 440">
+  <rect width="400" height="440" fill="#e8efe4"/>
+  <rect x="16" y="16" width="368" height="408" fill="none" stroke="#6a9b55" stroke-width="2" stroke-dasharray="10 8"/>
+  <circle cx="200" cy="155" r="60" fill="#174d35" opacity="0.16"/>
+  <path d="M105 335c0-52 42-92 95-92s95 40 95 92" fill="#174d35" opacity="0.16"/>
+  <text x="200" y="172" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="42" font-weight="800" fill="#103b2a">BP</text>
+  <text x="200" y="368" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#103b2a">Balmukund Patidar</text>
+  <text x="200" y="394" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#58625d">Photo Placeholder</text>
+</svg>
