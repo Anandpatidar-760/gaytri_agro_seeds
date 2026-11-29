@@ -3,7 +3,7 @@ import { Layout } from './components/Layout'
 import { About, Contact, Home, ImportExport, NotFound, Privacy, ProductCategory, ProductDetail, Products, Quality, Sustainability } from './pages/Pages'
 
 function App() {
-  return <BrowserRouter><Layout><Routes>
+  return <BrowserRouter basename={import.meta.env.BASE_URL}><Layout><Routes>
     <Route path="/" element={<Home />} />
     <Route path="/about" element={<About />} />
     <Route path="/products" element={<Products />} />

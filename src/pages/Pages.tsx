@@ -38,6 +38,7 @@ import {
 } from '../components/Layout'
 import { InquiryForm } from '../components/InquiryForm'
 import {
+  assetUrl,
   categories,
   categoryBySlug,
   productBySlug,
@@ -374,7 +375,7 @@ const leaders = [
     name: 'Balmukund Patidar',
     role: 'Proprietor & Founder | Gaytri Agro Seeds',
     headline: 'Multi-Speciality Business Leader & Agri-Entrepreneur',
-    image: '/images/leadership/balmukund-patidar.svg',
+    image: assetUrl('/images/leadership/balmukund-patidar.svg'),
     points: [
       'Founded Gaytri Agro Seeds in 2011, scaling operations across agriculture, renewable energy, and rural infrastructure.',
       'Spearheads a 100-acre commercial guava orchard utilizing residue-free biological crop management.',
@@ -387,7 +388,7 @@ const leaders = [
     name: 'Pintu Patidar',
     role: 'Chief Executive Officer (CEO) | Gaytri Agro Seeds',
     headline: 'Academic Qualifications: B.Tech & M.Tech (Udaipur)',
-    image: '/images/leadership/pintu-patidar.svg',
+    image: assetUrl('/images/leadership/pintu-patidar.svg'),
     points: [
       'Holds both Bachelor of Technology (B.Tech) and Master of Technology (M.Tech) degrees from Udaipur.',
       'Applies engineering precision to post-harvest cold chain management, grading, and export packaging.',
@@ -1015,22 +1016,22 @@ const certifications = [
   {
     title: 'APEDA RCMC Registration',
     subtitle: 'Issued by APEDA (Ministry of Commerce & Industry, Govt. of India). Eligible for APEDA export promotion schemes, phytosanitary facilitation & global buyer verification.',
-    image: '/images/certifications/cert-1.png',
+    image: assetUrl('/images/certifications/cert-1.png'),
   },
   {
     title: 'Importer-Exporter Code (IEC)',
     subtitle: 'Authorised for international import and export of fresh agricultural & horticultural commodities.',
-    image: '/images/certifications/cert-3.jpg',
+    image: assetUrl('/images/certifications/cert-3.jpg'),
   },
   {
     title: 'Registration Certificate of Establishment',
     subtitle: 'Madhya Pradesh Shops and Establishments Act, 1958 (Part - A)',
-    image: '/images/certifications/cert-2.png',
+    image: assetUrl('/images/certifications/cert-2.png'),
   },
   {
     title: 'Quality & Lab Compliance',
     subtitle: 'Product inspection & lab testing reports',
-    image: '/images/certifications/lab-report.pdf',
+    image: assetUrl('/images/certifications/lab-report.pdf'),
   },
 ]
 

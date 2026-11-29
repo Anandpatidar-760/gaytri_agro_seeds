@@ -82,16 +82,23 @@ type RawProduct = {
   originNotes: string
 }
 
+export function assetUrl(path: string): string {
+  if (!path.startsWith('/')) return path
+  const base = import.meta.env?.BASE_URL ?? '/'
+  return `${base}${path.slice(1)}`
+}
+
 function buildProducts(pool: string[], items: RawProduct[]): Product[] {
   return items.map((item, index) => {
     const fallbackGallery = rotateGallery(pool, index)
-    const gallery = item.gallery && item.gallery.length > 0 ? item.gallery : fallbackGallery
+    const rawGallery = item.gallery && item.gallery.length > 0 ? item.gallery : fallbackGallery
+    const gallery = rawGallery.map(assetUrl)
     return {
       slug: slugify(item.name),
       name: item.name,
       description: item.description,
       overview: item.overview,
-      image: item.image || gallery[0],
+      image: item.image ? assetUrl(item.image) : gallery[0],
       gallery,
       forms: item.forms,
       packaging: item.packaging,
@@ -304,7 +311,7 @@ export const categories: Category[] = [
     title: 'Fresh Vegetables for Global Markets',
     description:
       'Explore fresh vegetable sourcing opportunities tailored for wholesale distributors, retailers, and international produce buyers.',
-    image: '/images/vegetables/vegetables-main.jpg',
+    image: assetUrl('/images/vegetables/vegetables-main.jpg'),
     products: buildProducts(grainImages, [
       {
         name: 'Cucumber',
